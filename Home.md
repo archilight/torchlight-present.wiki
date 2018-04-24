@@ -18,7 +18,7 @@ To use:
 4. Select `File->Export->Model to Ppt ...` menu item
 5. This should get the following dialog box:
 
-![torchlight-report](https://raw.githubusercontent.com/archilight/torchlight-present/master/Images/torchlight-report-view.JPG)
+![torchlight-report](https://raw.githubusercontent.com/archilight/torchlight-present/master/Images/torchlight-present-view.JPG)
 
 6. Select the report type and document name to be exported.
 7. View the result.
